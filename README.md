@@ -8,6 +8,12 @@ ProbeMixer is not designed to support PNP sensors.
 
 ![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer095.jpg)
 
+## Dec 10, 2026
+
+Edited PCB layout to incorporate the regulator changes and bumped version number. Also, got rid of the clunky screw terminal model and had Claude build one closer to the actual part. Here's the new board model.
+
+![ProbeMixer V0.97](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer097.jpg)
+
 ## Nov 20, 2026
 
 Continued testing of the probe mixer. It is looking pretty good. Mixing NC and NO probes works correctly. I may do another test build run to validate the voltage regulator fix as well a few more tweaks before first manufacturing run. At this point to holiday season is starting to tax my time so it looks like February 2027 before first product availability.
