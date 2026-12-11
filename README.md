@@ -14,6 +14,8 @@ Edited PCB layout to incorporate the regulator changes and bumped version number
 
 ![ProbeMixer V0.97](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer097.jpg)
 
+![ProbeMixer V0.97](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer097-angle.jpg)
+
 ## Nov 20, 2026
 
 Continued testing of the probe mixer. It is looking pretty good. Mixing NC and NO probes works correctly. I may do another test build run to validate the voltage regulator fix as well a few more tweaks before first manufacturing run. At this point to holiday season is starting to tax my time so it looks like February 2027 before first product availability.
