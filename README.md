@@ -10,7 +10,7 @@ ProbeMixer is not designed to support PNP sensors.
 
 ## Dec 11, 2026 - ProbeMixer Mini
 
-I've been thinking about how I would install and use ProbeMixer. One thought I had was that it might be desirable to mount it on the CNC Router's Z assembly. This allows easy access for 3D and Touch Probes. A Tool Setter would still have be wired through the cable chains but that tends to be wired in and not moved.  For this application, space is at a premium so I designed a version that is 40x56 mm. I'm calling it ProbeMixer Mini. I dropped the power configurability and a few other things but it has most of the original ProbeMixer features. I will design a 3D printable case for it.
+I've been thinking about how I would install and use ProbeMixer. One thought I had was that it might be desirable to mount it on the CNC Router's Z assembly. This allows easy access for 3D and Touch Probes. A Tool Setter would still have be wired through the cable chains but that tends to be wired in and not moved.  For this application, space is at a premium so I designed a version that is 40x56 mm. I'm calling it ProbeMixer Mini. I dropped the power configurability and a few other things but it has most of the original ProbeMixer features. I am still tweaking the design and may change the I/O connectors but these images show the basic idea. I will design a 3D printable case for it.
 
 ![ProbeMixer V0.97](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixerMini097.jpg)
 ![ProbeMixer V0.97](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixerMini097-DIMS.jpg)
