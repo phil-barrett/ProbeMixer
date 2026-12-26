@@ -11,10 +11,13 @@ ProbeMixer is not designed to support PNP sensors.
 ## Dec 26, 2026 - ProbeMixer Mini evolution
 
 I have continued to refine the design of the the Probe Mixer. I made the following changes:
+- Changed the configuration from pin headers to a DIP switch.
 - Allowed inverting the output signal so it could be viewed as N.C.
 - Added 3.5 mm stereo jacks for touch and 3D probes.
 - Increase the size of input indicator LEDs and positioned them for clear ports in a case.
 - Changed the output and Tool Setter connectors to JST-PH (2 mm).
+
+I've always had a love/hate relationship with pin headers and shorting plugs. While cheap and simple the plugs can get lost.  DIP switches are a better way to go but required a complete redesign of the inverting circuit. Now, a simple switch setting controls N.C. vs N.O. I consider this a superior way to configure the mixing function.
 
 Inverting the output signal allows using an N.C. connection. If the wire is damaged the controller will see it as open and thus refuse to move the tool head. Thus, preventing probe destruction.
 
