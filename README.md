@@ -6,7 +6,7 @@ ProbeMixer supports 3 input devices: A touch probe, a 3D probe and a tool setter
 
 ProbeMixer is not designed to support PNP sensors.
 
-![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer095.jpg)
+![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer098-dims.jpg)
 
 ## Dec 26, 2026 - ProbeMixer Mini evolution
 
@@ -17,7 +17,7 @@ I have continued to refine the design of the the Probe Mixer. I made the followi
 - Increase the size of input indicator LEDs and positioned them for clear ports in a case.
 - Changed the output and Tool Setter connectors to JST-PH (2 mm).
 
-I've always had a love/hate relationship with pin headers and shorting plugs. While cheap and simple the plugs can get lost.  DIP switches are a better way to go but required a complete redesign of the inverting circuit. Now, a simple switch setting controls N.C. vs N.O. I consider this a superior way to configure the mixing function.
+I've always had a love/hate relationship with pin headers and shorting plugs. While cheap and simple the plugs can get lost.  DIP switches are a better way to go but required a complete redesign of the inverting circuit. Now, a simple switch setting controls N.C. vs N.O. I consider this a superior way to configure the mixing function. Note that the exact DIP switch has not been selected yet so the board graphics will change to match and 3D model will be updated.
 
 Inverting the output signal allows using an N.C. connection. If the wire is damaged the controller will see it as open and thus refuse to move the tool head. Thus, preventing probe destruction.
 
@@ -27,7 +27,11 @@ The probe input indicator LEDs were made larger and brighter. There were also sp
 
 A Tool Setter is usually permanently connected to the controller so it can be connected via the JST style connector.
 
+I've also started designing a case for the ProbeMixer. The idea is that it would mount on the Z Assembly and this the Touch and 3D Probes ports would be available at that point and use relatively short cables. Both kind of probes live in a drawer and I only bring them out when setting up a job. The top half of the case is more complex and I will design it (or have Claude do it) when I get the final boards. It is my intent that the case top will have labels. There wasn't enough space on the PCB to label the configuration switches. I did add that information to the bottom of the PCB.
 
+![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMIxer%20Mini%20v098%20%2B%20Case%20lower%20half.jpeg)
+
+![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer098-bottom.jpg)
 
 
 ## Dec 11, 2026 - ProbeMixer Mini
