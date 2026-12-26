@@ -14,6 +14,7 @@ I have continued to refine the design of the the Probe Mixer. I made the followi
 - Changed the configuration from pin headers to a DIP switch.
 - Allowed inverting the output signal so it could be viewed as N.C.
 - Added 3.5 mm stereo jacks for touch and 3D probes.
+- Added alternative touch and 3D probe pin header inputs.
 - Increase the size of input indicator LEDs and positioned them for clear ports in a case.
 - Changed the output and Tool Setter connectors to JST-PH (2 mm).
 
