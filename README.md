@@ -8,6 +8,25 @@ ProbeMixer is not designed to support PNP sensors.
 
 ![ProbeMixer V0.95](https://github.com/phil-barrett/ProbeMixer/blob/main/Photos/ProbeMixer095.jpg)
 
+## Dec 26, 2026 - ProbeMixer Mini evolution
+
+I have continued to refine the design of the the Probe Mixer. I made the following changes:
+- Allowed inverting the output signal so it could be viewed as N.C.
+- Added 3.5 mm stereo jacks for touch and 3D probes.
+- Increase the size of input indicator LEDs and positioned them for clear ports in a case.
+- Changed the output and Tool Setter connectors to JST-PH (2 mm).
+
+Inverting the output signal allows using an N.C. connection. If the wire is damaged the controller will see it as open and thus refuse to move the tool head. Thus, preventing probe destruction.
+
+The stereo jacks are to make it easy to use "transient" connected probes.  Generally, these kind of probes are only connected when actually probing.
+
+The probe input indicator LEDs were made larger and brighter. There were also spaced farther apart for view ports in a case lid. The idea is that there needs to be shrouds so that a given LED light only goes to its intended view port.
+
+A Tool Setter is usually permanently connected to the controller so it can be connected via the JST style connector.
+
+
+
+
 ## Dec 11, 2026 - ProbeMixer Mini
 
 I've been thinking about how I would install and use ProbeMixer. One thought I had was that it might be desirable to mount it on the CNC Router's Z assembly. This allows easy access for 3D and Touch Probes. A Tool Setter would still have be wired through the cable chains but that tends to be wired in and not moved and touch and 3D probes usage is often transient.  For this application, space is at a premium so I designed a version that is 40x56 mm. I'm calling it ProbeMixer Mini. I dropped the power configurability and a few other things but it has most of the original ProbeMixer features. The Mini runs at one voltage, 12V or 24V, and does not support 5V operation. I am still tweaking the design and may change the I/O connectors but these images show the basic idea. I will design a 3D printable case for it.
